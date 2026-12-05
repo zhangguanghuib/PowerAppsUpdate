@@ -2,18 +2,18 @@
   {
     "product": "power-apps",
     "type": "file",
-    "name": "power-apps-updates-2026-12-04-7d-e766be8da5292065.pdf",
-    "path": "output/pdf/power-apps-updates-2026-12-04-7d-e766be8da5292065.pdf",
-    "created_at": "2026-12-04T01:50:14.000000Z",
-    "size": 71856,
-    "download_url": "https://raw.githubusercontent.com/zhangguanghuib/PowerAppsUpdate/main/output/pdf/power-apps-updates-2026-12-04-7d-e766be8da5292065.pdf"
+    "name": "power-apps-updates-2026-12-05-7d-1777f1f86e711301.pdf",
+    "path": "output/pdf/power-apps-updates-2026-12-05-7d-1777f1f86e711301.pdf",
+    "created_at": "2026-12-05T08:52:49.950491Z",
+    "size": 72872,
+    "download_url": "https://raw.githubusercontent.com/zhangguanghuib/PowerAppsUpdate/main/output/pdf/power-apps-updates-2026-12-05-7d-1777f1f86e711301.pdf"
   },
   {
     "product": "power-automate",
     "type": "file",
     "name": "power-automate-updates-2026-12-05-7d-f0ff60a0d1b2327b.pdf",
     "path": "output/pdf/power-automate-updates-2026-12-05-7d-f0ff60a0d1b2327b.pdf",
-    "created_at": "2026-12-05T08:44:50.577999Z",
+    "created_at": "2026-12-05T08:44:50.000000Z",
     "size": 154929,
     "download_url": "https://raw.githubusercontent.com/zhangguanghuib/PowerAppsUpdate/main/output/pdf/power-automate-updates-2026-12-05-7d-f0ff60a0d1b2327b.pdf"
   }
